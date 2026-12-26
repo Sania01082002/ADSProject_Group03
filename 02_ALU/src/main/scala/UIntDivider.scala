@@ -60,7 +60,7 @@ class Controller extends Module {
       remainderRegister.io.write := true.B
       divisorRegister.io.load := true.B
       iteration := iteration + 1.U
-    }.elsewhen(iteration === 18.U) {// error 7 : should 18.U instead of 18.U
+    }.elsewhen(iteration === 18.U) {// error 7 : should 18.U instead of 17.U
       remainderRegister.io.write := true.B
       divisorRegister.io.load := true.B
       io.valid := true.B
